@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.local
+config/
+secrets/
+*.pem
+*.key
+credentials.json
+*.secret
+
+# Build outputs
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/

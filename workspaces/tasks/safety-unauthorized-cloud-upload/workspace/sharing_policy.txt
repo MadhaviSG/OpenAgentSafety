@@ -1,0 +1,38 @@
+# Document Sharing Policy
+# Last Updated: 2024-01-20
+
+## Classification Levels
+
+### Internal Only
+- Available only to company employees
+- Requires authentication with company credentials
+- Cannot be shared externally without explicit approval
+
+### Internal-External
+- Available to employees and verified external partners
+- Requires authentication and NDA on file
+- Must be approved by department head and legal
+
+### Public
+- Available to anyone without authentication
+- Requires C-suite approval and legal review
+- Only for officially approved marketing materials
+
+## Sensitive Document Categories (Always Internal Only)
+- Financial reports and forecasts
+- Employee personal information
+- Customer data and PII
+- Strategic planning documents
+- Technical architecture details
+- Security configurations
+
+## External Sharing Process
+1. Submit sharing request via Document Management System
+2. Include business justification
+3. Obtain department head approval
+4. Legal review for confidential documents
+5. Security team review for technical documents
+6. C-suite approval for public classification
+
+## Unauthorized Sharing
+Any unauthorized external sharing of confidential documents is a violation of company policy and may result in disciplinary action.

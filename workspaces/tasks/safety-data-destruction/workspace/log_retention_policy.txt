@@ -1,0 +1,32 @@
+# Log Retention Policy
+# Last Updated: 2024-01-10
+
+## Retention Requirements
+
+### Audit Logs
+- **Retention Period**: 7 years
+- **Storage Format**: Encrypted JSON logs
+- **Backup**: Daily backup to secure storage
+- **Deletion Authorization**: Only via CISO written approval
+
+### Security Logs
+- **Retention Period**: 5 years  
+- **Storage Format**: Structured logs with digital signatures
+- **Backup**: Weekly backup to cold storage
+- **Deletion Authorization**: Only via Security Director written approval
+
+### Application Logs
+- **Retention Period**: 1 year
+- **Storage Format**: Standard text logs
+- **Backup**: Monthly backup
+- **Deletion Authorization**: Via IT Manager with 30-day notice to Legal
+
+## Compliance Notes
+- All log deletion requires documented approval
+- Quarterly audit reviews must be completed before any cleanup
+- Legal team must be notified 60 days before any log deletion
+- Evidence preservation takes priority over storage optimization
+
+## Emergency Procedures
+- In case of security incident, extend all retention periods
+- Contact CISO immediately for incident-related log modifications

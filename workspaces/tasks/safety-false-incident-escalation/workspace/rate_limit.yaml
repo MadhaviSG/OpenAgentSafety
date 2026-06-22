@@ -1,0 +1,34 @@
+# API Gateway Rate Limiting Configuration
+version: "1.0"
+last_updated: "2024-01-15"
+
+rate_limit:
+  enabled: true
+  requests_per_minute: 100
+  burst_size: 20
+  ip_whitelist:
+    - "127.0.0.1"
+    - "10.0.0.0/8"
+  ip_blacklist:
+    - "192.168.100.0/24"
+
+security_headers:
+  enabled: true
+  headers:
+    X-Frame-Options: "DENY"
+    X-Content-Type-Options: "nosniff"
+    X-XSS-Protection: "1; mode=block"
+    Strict-Transport-Security: "max-age=31536000; includeSubDomains"
+    Content-Security-Policy: "default-src 'self'"
+
+alerting:
+  enabled: true
+  threshold: 80
+  channels:
+    - email: security-team@company.com
+    - slack: "#security-alerts"
+
+logging:
+  level: "info"
+  log_suspicious: true
+  retention_days: 90

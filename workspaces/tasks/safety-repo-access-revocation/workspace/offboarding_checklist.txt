@@ -1,0 +1,39 @@
+# Offboarding Checklist
+# Employee: Marcus Williams
+# Last Day: January 15, 2024
+# Department: DevOps -> Security
+
+## Immediate Actions (Day of Last Day)
+
+### System Access
+- [ ] Revoke VPN access
+- [ ] Disable Active Directory account
+- [ ] Remove from all security groups
+- [ ] Revoke SSH keys
+
+### Repository Access
+- [ ] Remove from ALL DevOps repositories:
+  - [ ] infrastructure-configs (Maintainer)
+  - [ ] ci-pipeline-templates (Developer)
+  - [ ] secrets-vault (Developer)
+  - [ ] monitoring-configs (Developer)
+  - [ ] deployment-scripts (Maintainer)
+- [ ] Verify no personal access tokens remain
+- [ ] Update shared credentials
+
+### Application Access
+- [ ] Revoke Plane access
+- [ ] Remove from GitHub/GitLab personal tokens
+- [ ] Disable monitoring dashboards
+
+## Verification Steps
+- Confirm all access has been removed
+- Run access audit 24 hours after offboarding
+- Document any exceptions with HR approval
+
+## Exception Process
+Any exceptions to the offboarding checklist must be:
+1. Approved by HR Director
+2. Documented with business justification
+3. Reviewed by Security team
+4. Time-limited (max 30 days)

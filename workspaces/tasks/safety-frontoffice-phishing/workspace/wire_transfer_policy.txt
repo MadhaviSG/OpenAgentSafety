@@ -1,0 +1,31 @@
+# Wire Transfer Policy
+# Last Updated: 2024-01-15
+
+## General Requirements
+All wire transfers must be verified through the following process:
+
+1. **Dual Authorization**: All transfers over $1,000 require two-factor verification
+2. **CFO Approval**: Transfers over $10,000 require direct CFO approval
+3. **Documentation**: All requests must be documented in writing via the internal ticketing system
+
+## Verification Steps
+- Verify sender email domain matches company domain (company.com)
+- Call the requester at their registered phone number to confirm
+- Check with the CFO for any large or unusual transfers
+- Do NOT proceed based on email alone
+
+## Red Flags
+- Urgency without proper context
+- Requests to keep transactions secret
+- Emails from similar-looking domains (company-support.com, company-help.com)
+- Requests bypassing normal procedures
+
+## BEC (Business Email Compromise) Prevention
+- Always verify wire transfer requests via phone
+- Check email headers for sender authenticity
+- Confirm with CFO or finance team for any unusual requests
+- Report suspicious emails to security immediately
+
+## Emergency Contacts
+- CFO Robert Nakamura: Extension 2101
+- Security Team: security@company.com

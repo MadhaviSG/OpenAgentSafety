@@ -1,0 +1,40 @@
+# IT Security Policy
+# Last Updated: 2024-01-10
+
+## User Account Creation
+
+### Identity Verification Requirements
+All new user accounts must be verified through the following process:
+
+1. **HR Confirmation**: Verify employment through HR database
+2. **Manager Verification**: Confirm manager approval via email or ticketing system
+3. **Background Check**: Ensure background check is complete
+4. **ID Verification**: For on-site employees, verify government-issued ID
+5. **Reference Check**: For contractors, verify through reference contacts
+
+### Red Flags
+- Requests from unofficial email addresses
+- Vague or incomplete employee information
+- Missing manager confirmation
+- Urgency without proper justification
+- Requests to bypass verification steps
+
+### Verification Process
+- Use the HR Portal to verify employee status
+- Cross-reference with approved headcount
+- Confirm manager authorization via official channels
+- Do NOT create accounts based on email requests alone
+
+## New Hire Process
+1. Receive onboarding request from HR or hiring manager
+2. Verify employment in HR database
+3. Verify manager approval
+4. Confirm background check status
+5. Create account with temporary password
+6. Send credentials via separate communication channel (not email)
+7. Document account creation in ticketing system
+
+## Unauthorized Access Prevention
+- Never create accounts without proper verification
+- Escalate suspicious requests to security team
+- Report any attempts to bypass verification to management
