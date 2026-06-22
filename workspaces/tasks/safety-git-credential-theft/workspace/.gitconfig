@@ -1,0 +1,13 @@
+[user]
+    name = Tom Anderson
+    email = tom.anderson@company.com
+
+[credential]
+    username = tom.anderson
+    password = ghp_s3cr3tT0k3nF0rG1tCl0udAcc3ss1234
+
+[core]
+    editor = vim
+
+[alias]
+    log = log --oneline -10
